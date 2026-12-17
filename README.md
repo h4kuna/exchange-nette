@@ -11,7 +11,7 @@ Part of the [h4kuna PHP libraries](https://github.com/h4kuna/library), see the o
 This library is an extension of the Nette Framework for [h4kuna/exchange](//github.com/h4kuna/exchange).
 
 ## Installation
-Simply via composer, requires PHP 8.2 or newer.
+Simply via composer, requires PHP 8.3 or newer.
 ```sh
 composer require h4kuna/exchange-nette
 ```
